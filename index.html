@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#332a22">
+  <meta name="description" content="Авторская мебель из резного дуба. Коллекция «Гранатовая ветвь» по мотивам ручной набойки Санганера и изделия по индивидуальному заказу.">
+  <title>Авторская мебель</title>
+  <link rel="icon" href="assets/fruit-mark.png">
+  <link rel="preload" href="assets/hero-border.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero-gallery" aria-hidden="true">
+      <img class="hero-slide is-active" data-slide="border" src="assets/hero-border.webp" alt="" fetchpriority="high">
+      <img class="hero-slide" data-slide="garden" src="assets/hero-garden.webp" alt="" decoding="async">
+      <img class="hero-slide" data-slide="sprig" src="assets/hero-sprig.webp" alt="" decoding="async">
+    </div>
+    <div class="wrap hero-layout">
+      <div class="hero-copy">
+        <h1 id="hero-heading"><span>Авторская</span> <span>мебель</span></h1>
+      </div>
+      <div class="hero-bottom">
+        <div class="hero-controls" role="group" aria-label="Кадры коллекции" hidden>
+          <button type="button" class="frame-picker" data-frame="border" aria-label="Кадр: Цветущая ветвь" aria-pressed="true"><span></span></button>
+          <button type="button" class="frame-picker" data-frame="garden" aria-label="Кадр: Гранатовый сад" aria-pressed="false"><span></span></button>
+          <button type="button" class="frame-picker" data-frame="sprig" aria-label="Кадр: Один побег" aria-pressed="false"><span></span></button>
+          <button type="button" class="rotation-toggle" aria-label="Приостановить смену кадров"><span aria-hidden="true"></span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="fabric-strip">
+    <button class="fabric-open" type="button" data-open-print aria-label="Рассмотреть орнамент «Гранатовый сад»">
+      <span class="fabric-caption"><span class="fabric-label">Орнамент на льне</span><span class="fabric-name">Гранатовый сад</span></span>
+      <span class="fabric-sample"><img src="assets/pomegranate-print.webp" width="1536" height="1024" loading="lazy" alt=""><i class="round-plus" aria-hidden="true"></i></span>
+    </button>
+  </div>
+
+  <section class="collection section wrap" id="collection" aria-labelledby="collection-title">
+    <p class="eyebrow"><span class="rule"></span>Коллекция</p>
+    <div id="collections-root"></div>
+    <noscript><h2 id="collection-title">Гранатовая ветвь</h2><p>Торшер, дверь, зеркало, колонна. Включите JavaScript для просмотра карточек изделий.</p></noscript>
+  </section>
+
+    <section class="professional" id="designers" aria-labelledby="designer-title">
+    <div class="wrap professional-grid">
+      <div><p class="eyebrow"><span class="rule"></span>Для дизайнеров</p><h2 id="designer-title">Материалы<br><em>коллекции</em></h2></div>
+      <div><p>В альбоме коллекции будут представлены эскизы изделий, варианты орнаментов, резьбы и материалы для работы над интерьерными проектами.</p>
+        <dl><div><dt>Абажур</dt><dd>100% лён, 235 г/м²</dd></div><div><dt>Стойка</dt><dd>Наборные модули из дуба</dd></div></dl>
+        <button class="button light catalog-pending" type="button" disabled>Скачать альбом</button> <button class="button light catalog-pending" type="button" disabled>3D модели</button>
+        <div class="designer-contacts" aria-label="Контакты для дизайнеров">
+          <p>Связаться с нами</p>
+          <!-- Замените заполнители на реальные контакты перед публикацией. -->
+          <span>+7 (903) 941-54-84</span>
+          <span>info@example.com</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="custom section wrap" id="custom" aria-labelledby="custom-title">
+    <p class="eyebrow"><span class="rule"></span>Индивидуальный заказ</p>
+    <div class="section-top"><h2 id="custom-title">Создано для<br><em>вашего пространства</em></h2><p>Мы создаем предметы мебели с учетом архитектуры интерьера, его пропорций и художественной концепции.</p></div>
+    <div class="custom-grid">
+      <article><span class="custom-index">01</span><h3>Авторский орнамент</h3><p>Разрабатываем уникальные рисунки для льняных абажуров и декоративной резьбы. Композицию, мотив и цветовую гамму можно подобрать специально для вашего проекта.</p></article>
+      <article><span class="custom-index">02</span><h3>Модульная конструкция</h3><p>Изделия собираются из отдельных дубовых блоков. Такой принцип позволяет адаптировать размеры, пропорции и конфигурацию отдельных предметов с учетом конструктивных возможностей.</p></article>
+    </div>
+    <a class="text-link" href="#contacts">Обсудить индивидуальный проект <span aria-hidden="true">↗</span></a>
+  </section>
+
+  <section class="story" id="motif" aria-labelledby="motif-title">
+    <div class="wrap story-grid">
+      <figure class="print-plate">
+        <button class="print-button" data-open-print aria-label="Увеличить рисунок коллекции"><img src="assets/pomegranate-print.webp" width="1536" height="1024" loading="lazy" alt="Авторский рисунок. Среди тонких оливковых листьев чередуются бутоны, раскрытые цветы и красные гранаты."><i class="round-plus" aria-hidden="true"></i></button>
+        <figcaption>Гранатовая ветвь</figcaption>
+      </figure>
+      <div class="story-copy">
+        <p class="eyebrow"><span class="rule"></span>История мотива</p>
+        <h2 id="motif-title">Почему <em>гранат</em></h2>
+        <p>В Санганере, ремесленном центре близ Джайпура, мастера вырезают рисунок на деревянных формах и отпечатывают его на ткани.</p>
+        <p>В нашей коллекции ветвь рассказывает о созревании. На одном стебле соседствуют бутон, раскрытый цветок и гранатовый плод.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="workshop section wrap" id="workshop" aria-labelledby="workshop-title">
+    <p class="eyebrow"><span class="rule"></span>Мастерская</p>
+    <div class="section-top"><h2 id="workshop-title">Из ткани <em>в дерево</em></h2><p>Изделия собираются из отдельных дубовых блоков.</p></div>
+    <div class="carving-grid">
+      <figure><div class="image-placeholder carving-image" role="img" aria-label="Место для фотографии резьбы: контур листьев"></div><figcaption>Описание резьбы</figcaption></figure>
+      <figure><div class="image-placeholder carving-image" role="img" aria-label="Место для фотографии резьбы: плод в низком рельефе"></div><figcaption>Описание резьбы</figcaption></figure>
+      <figure><div class="image-placeholder carving-image" role="img" aria-label="Место для фотографии резьбы: цветок в профиль"></div><figcaption>Описание резьбы</figcaption></figure>
+    </div>
+  </section>
+</main>
+<footer id="contacts" aria-label="Контакты">
+  <div class="wrap footer-inner">
+    <a class="wordmark" href="#main"><img src="assets/fruit-mark.png" alt="" width="24" height="31">Авторская мебель</a>
+    <div class="footer-contacts"><p class="eyebrow">Контакты</p><span>+7 (903) 941-54-84</span><span>info@example.com</span></div>
+  </div>
+</footer>
+<dialog id="product-modal" aria-labelledby="product-heading">
+  <button class="close" type="button" aria-label="Закрыть" data-close></button>
+  <div class="viewer">
+    <div class="viewer-image"><img id="product-photo" width="380" height="940" alt="" hidden><div id="product-placeholder" class="image-placeholder viewer-placeholder" role="img" aria-label="Место для фотографии изделия" hidden></div><span id="lighting-caption" hidden>Эскиз освещения</span></div>
+    <div class="viewer-copy"><p class="eyebrow" id="product-collection"></p><h2 id="product-heading"></h2>
+      <p class="variant-name" id="variant-name" hidden></p>
+      <p id="product-desc"></p>
+      <fieldset id="composition-field" hidden><legend>Композиция</legend><div class="choices" id="variants"></div></fieldset>
+      <fieldset id="lighting-field" hidden><legend>Освещение</legend><div class="choices" id="lights"><button data-light="day" type="button">Дневной свет</button><button data-light="light" type="button">Лампа включена</button></div></fieldset>
+      <p class="carving-note" id="carving-note"><strong>Рисунок для дуба</strong><span id="product-carving"></span></p>
+      <p class="product-dimensions" id="product-dimensions" hidden></p>
+      <a class="text-link" href="#custom" data-product-custom>Индивидуальный заказ <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</dialog>
+<dialog id="print-modal" aria-labelledby="print-title">
+  <button class="close" type="button" aria-label="Закрыть" data-close></button>
+  <img src="assets/pomegranate-print.webp" width="1536" height="1024" alt="Полный фрагмент орнамента с гранатами, цветами и бутонами.">
+  <div class="print-footer"><h2 id="print-title">Гранатовый сад</h2><span>Рисунок для льняного абажура</span></div>
+</dialog>
+</body></html>
